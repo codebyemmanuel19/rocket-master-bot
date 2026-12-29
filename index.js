@@ -5,7 +5,7 @@ const bot = new Bot(process.env.BOT_TOKEN);
 const OWNER = (process.env.OWNER_USERNAME || '').replace('@', '');
 const NAME = 'Rocket Master';
 
-const WELCOME =
+const WELCOME = 
   'Welcome to ' + NAME + '!\n\n' +
   '90 FREELANCERS NEEDED FOR THE FOLLOWING PROJECTS 💻\n\n' +
   'We’re looking for freelancers interested in:\n\n' +
