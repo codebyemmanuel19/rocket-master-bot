@@ -2,7 +2,7 @@ const { Bot, InlineKeyboard, webhookCallback } = require('grammy');
 
 const bot = new Bot(process.env.BOT_TOKEN);
 const OWNER = (process.env.OWNER_USERNAME || '').replace('@', '');
-const NAME = 'Freelancer Jobs';
+const NAME = 'Freelance Jobs';
 
 const WELCOME =
   'Welcome to ' + NAME + '!\n\n' +
