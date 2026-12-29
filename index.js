@@ -3,7 +3,7 @@ const { Bot, InlineKeyboard } = require('grammy');
 
 const bot = new Bot(process.env.BOT_TOKEN);
 const OWNER = (process.env.OWNER_USERNAME || '').replace('@', '');
-const NAME = 'Rocket Master';
+const NAME = 'Freelancer jobs';
 
 const WELCOME =
   'Welcome to ' + NAME + '!\n\n' +
