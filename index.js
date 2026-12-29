@@ -7,10 +7,16 @@ const NAME = 'Rocket Master';
 
 const WELCOME =
   'Welcome to ' + NAME + '!\n\n' +
-  'Tap the button below to message me directly on Telegram.';
+  '90 FREELANCERS NEEDED FOR THE FOLLOWING PROJECTS 💻\n\n' +
+  'We’re looking for freelancers interested in:\n\n' +
+  '• Typing\n' +
+  '• Writing\n' +
+  '• Translation\n' +
+  '• Data Entry\n\n' +
+  'Interested? Click “Start” to send me a direct message for project and application details.';
 
 async function sendWelcome(ctx) {
-  const kb = new InlineKeyboard().url('Message me', 'https://t.me/' + OWNER);
+  const kb = new InlineKeyboard().url('Start', 'https://t.me/' + OWNER);
   await ctx.reply(WELCOME, { reply_markup: kb });
 }
 
